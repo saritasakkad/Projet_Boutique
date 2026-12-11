@@ -10,6 +10,8 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+
+
 h1{
     display: flex;
     align-items: center;
@@ -20,22 +22,78 @@ h1{
 }
 
 main{
+    width: min(1100px, 92%);
+    margin: 30px auto;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    
+    flex-direction: column;
+    gap: 30px;
 }
 
-.formulaire{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 20px;
-    width: 200px;
-    padding: 10px;
-    background-color: rgb(11, 8, 45);
+
+.formulaire {
+    background: #fff9fb;
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(180, 120, 160, 0.18);
+    border: 2px solid #ffe1ee;
 }
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 220px;
+}
+
+.champ label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: 2px solid #ffd6e7;
+    background: #fff;
+    color: #4a3b52;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #ff9ec7;
+    box-shadow: 0 0 0 4px rgba(255, 158, 199, 0.25);
+}
+
+.message {
+    margin: 12px 0 0;
+    min-height: 20px;
+    font-weight: bold;
+    color: #e5486b;
+}
+
+
+button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: inherit;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    color: #383838;
+    background: linear-gradient(135deg, #ff9ec7, #f26aa0);
+    box-shadow: 0 6px 14px rgba(180, 120, 160, 0.18);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
 
 p{
     color: azure;
@@ -56,3 +114,5 @@ button{
     font-size: 15px;
     font-weight: 600;
 }
+
+
