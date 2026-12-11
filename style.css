@@ -10,8 +10,7 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
-
+/* Titre */
 h1{
     display: flex;
     align-items: center;
@@ -29,7 +28,7 @@ main{
     gap: 30px;
 }
 
-
+/* Formulaire */
 .formulaire {
     background: #fff9fb;
     padding: 24px;

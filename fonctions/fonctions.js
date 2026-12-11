@@ -5,10 +5,10 @@ function calculerReduction(prix) {
     return prix;
 };
 
-// console.log(calculerReduction(60));
+console.log(calculerReduction(60));
 
 function verifierPrix(prix) {
     return prix > 70 ? "Jeu Cher" : "Prix correct";
 };
 
-// console.log(verifierPrix(60));
+console.log(verifierPrix(60));

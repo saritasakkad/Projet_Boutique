@@ -12,7 +12,6 @@
     <header>
         <h1>Ma Boutique Gaming</h1>
     </header>
-
     <main>
         <!-- Formulaire -->
     <section class="formulaire">
@@ -20,17 +19,15 @@
         <form action=""></form>
         <form id="form-Gaming" novalidate>
             <div class="champ">
-                <label></label>
+                <label for="titre"></label>
                 <input type="text" id="titre" placeholder="Nom du jeu">
         </div>
-
         <div class="champ">
-            <label></label>
+            <label for="prix"></label>
             <input type="number" id="prix"  placeholder="Prix">
         </div>
-
         <div class="champ">
-            <label></label>
+            <label for="categorie"></label>
             <select id="categorie">
                 <option value="">Action</option>
                 <option value="Action">Action</option>
@@ -39,18 +36,15 @@
                 <option value="Animation">Survie</option>
             </select>
         </div>
-
         <button type="submit" id="btn-ajouter" class="btn-ajouter">Ajouter un jeu</button>
         </form>
         <p id="message" class="message"></p>
-
         <p id="compteur">Nombre de Gaming : 0</p>
         <button type="submit" id="btn-ajouter" class="btn-ajouter">Afficher les jeux chers (>60€)</button>
             <div id="liste-jeux"></div>
     </section>
-    
 </main>
-
-    <script type="module" src="./mains.js"></script>    <!-- JS -->
+    <!-- JS -->
+    <script type="module" src="./mains.js"></script> 
 </body>
 </html>
