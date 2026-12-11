@@ -20,13 +20,10 @@ afficherJeuxs();
 
 Boutique.afficherJeuxs().forEach((jeux) => console.log(jeux.afficher()));
 
+console.log("jeuxs nom :", Boutique.afficherJeuxs().filter((jeux) => jeux.nom === " "));
 console.log("jeuxs d'action :", Boutique.afficherJeuxs().filter((jeux) => jeux.categorie === "Action"));
+console.log("jeuxs prix :", Boutique.afficherJeuxs().filter((jeux) => jeux.prix === " "));
 
-
-
-// jeuxsInitiaux.forEach((jeux) => {
-    // boutique.ajouterJeuxs(new Jeu(jeux.nom, jeux.prix, jeux.categorie));
-// })
 
 
 Jeu
@@ -39,10 +36,9 @@ verifierPrix
 formGaming.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const titre = champTitre.value.trim();
+    const titre = champTitre.value;
     const prix = parseFloat(champPrix.value);
     const categorie = parseFloat(champCategorie.value);
-
 
 
     if (!titre || Number.isNaN(prix) || categorie <= 0 || prix < 0 || !categorie) {
@@ -51,7 +47,7 @@ formGaming.addEventListener("submit", (event) => {
     }
 
 
-    const Gaming = new Gaming(titre, prix, genre);
+    const Gaming = new Gaming(titre, prix, categorie);
     const estUnAjout = indexDuGaming === null;
     let indexDuGaming;
 
@@ -60,6 +56,6 @@ formGaming.addEventListener("submit", (event) => {
         indexDuGaming = Boutique.nombreGamings() - 1;
     } 
 
-    mettreEnEvidence(indexDuGaming);
     afficherMessage(estUnAjout ? "Jeux ajouté !" : "", true);
 });
+
