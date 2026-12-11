@@ -1,7 +1,3 @@
-import { Jeu } from "../classes/Jeu";
-import { Boutique } from "../classes/Boutique";
-
-
 function calculerReduction(prix) {
     if(prix > 60){
         return prix * 0.9;
@@ -16,6 +12,3 @@ function verifierPrix(prix) {
 };
 
 // console.log(verifierPrix(60));
-
-
-// Importer ces fonctions dans main.js.
