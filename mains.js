@@ -5,15 +5,17 @@ import { calculerReduction, verifierPrix } from "../fonctions/fonctions";
 
 
 
-const titreFormulaire = document.getElementById("titre-formulaire");
-
 const champTitre = document.getElementById("titre");
 const champPrix = document.getElementById("prix");
 const champCategorie = document.getElementById("categorie");
 
 function afficherJeuxs() {
     const boutique = Boutique;
-    return boutique;
+    const jeu = Jeu;
+    const calculerReduc = calculerReduction;
+    const verifierPrx = verifierPrix;
+
+    return boutique, jeu, calculerReduc, verifierPrx;
 };
 
 afficherJeuxs();
@@ -24,13 +26,7 @@ console.log("jeuxs nom :", Boutique.afficherJeuxs().filter((jeux) => jeux.nom ==
 console.log("jeuxs d'action :", Boutique.afficherJeuxs().filter((jeux) => jeux.categorie === "Action"));
 console.log("jeuxs prix :", Boutique.afficherJeuxs().filter((jeux) => jeux.prix === " "));
 
-
-
-Jeu
-// Boutique
-calculerReduction
-verifierPrix
-
+console.log(afficherJeuxs());
 
 
 formGaming.addEventListener("submit", (event) => {
