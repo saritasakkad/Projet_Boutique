@@ -3,8 +3,6 @@ import { Boutique } from "../classes/Boutique";
 import { calculerReduction, verifierPrix } from "../fonctions/fonctions";
 
 
-
-
 const champTitre = document.getElementById("titre");
 const champPrix = document.getElementById("prix");
 const champCategorie = document.getElementById("categorie");
@@ -28,7 +26,6 @@ console.log("jeuxs prix :", Boutique.afficherJeuxs().filter((jeux) => jeux.prix 
 
 console.log(afficherJeuxs());
 
-
 formGaming.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -36,12 +33,10 @@ formGaming.addEventListener("submit", (event) => {
     const prix = parseFloat(champPrix.value);
     const categorie = parseFloat(champCategorie.value);
 
-
     if (!titre || Number.isNaN(prix) || categorie <= 0 || prix < 0 || !categorie) {
         afficherMessage("Merci de remplir tous les champs avec des valeurs valides.");
         return;
     }
-
 
     const Gaming = new Gaming(titre, prix, categorie);
     const estUnAjout = indexDuGaming === null;
