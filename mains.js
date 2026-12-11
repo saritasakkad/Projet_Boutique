@@ -1,6 +1,10 @@
-import { Jeu } from "../classes/Jeu";
-import { Boutique } from "../classes/Boutique";
-import { calculerReduction, verifierPrix } from "../fonctions/fonctions";
+import { Jeu } from "./classes/Jeu";
+import { Boutique } from "./classes/Boutique";
+import { calculerReduction, verifierPrix } from "./fonctions/fonctions";
+
+// import { Jeu } from "../classes/Jeu";
+// import { Boutique } from "../classes/Boutique";
+// import { calculerReduction, verifierPrix } from "../fonctions/fonctions";
 
 
 const champTitre = document.getElementById("titre");
@@ -50,3 +54,10 @@ formGaming.addEventListener("submit", (event) => {
     afficherMessage(estUnAjout ? "Jeux ajouté !" : "", true);
 });
 
+
+
+// je test & rien ne s'affiche 
+
+// quand je fait un comentair sur tout le code au desus akkad s'affice 
+let nom = "akkad";
+console.log(nom);

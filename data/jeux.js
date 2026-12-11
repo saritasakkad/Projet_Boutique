@@ -1,5 +1,9 @@
+// import { Jeu } from "./classes/Jeu";
+// import { Boutique } from "./classes/Boutique";
+
 import { Jeu } from "../classes/Jeu";
 import { Boutique } from "../classes/Boutique";
+
 
 const boutique = new Boutique();
 
