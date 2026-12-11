@@ -33,3 +33,33 @@ Jeu
 // Boutique
 calculerReduction
 verifierPrix
+
+
+
+formGaming.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const titre = champTitre.value.trim();
+    const prix = parseFloat(champPrix.value);
+    const categorie = parseFloat(champCategorie.value);
+
+
+
+    if (!titre || Number.isNaN(prix) || categorie <= 0 || prix < 0 || !categorie) {
+        afficherMessage("Merci de remplir tous les champs avec des valeurs valides.");
+        return;
+    }
+
+
+    const Gaming = new Gaming(titre, prix, genre);
+    const estUnAjout = indexDuGaming === null;
+    let indexDuGaming;
+
+    if (estUnAjout) {
+        Boutique.ajouterGaming(Gaming);
+        indexDuGaming = Boutique.nombreGamings() - 1;
+    } 
+
+    mettreEnEvidence(indexDuGaming);
+    afficherMessage(estUnAjout ? "Jeux ajouté !" : "", true);
+});
